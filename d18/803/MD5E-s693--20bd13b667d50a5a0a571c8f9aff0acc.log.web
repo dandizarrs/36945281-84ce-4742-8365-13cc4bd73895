@@ -1,0 +1,8 @@
+1796360684s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/extensions/quality_metrics/runtime_s/.zarray?versionId=P08cPVLPoM3fBfYkT9flmvCQVlBW5LF7
+1796360685s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=extensions%2Fquality_metrics%2Fruntime_s%2F.zarray&download=true
+1796360695s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/extensions/template_metrics/runtime_s/.zarray?versionId=j8A6s5g_e_7L6TX1OfxPNoXG9uXlpzxJ
+1796360695s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=extensions%2Ftemplate_metrics%2Fruntime_s%2F.zarray&download=true
+1796360733s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/recording/.zarray?versionId=WrLmRFbX0oZGoY9rqNcZAH8S1wT96Y3I
+1796360733s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=recording%2F.zarray&download=true
+1796360736s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/sorting_provenance/.zarray?versionId=wery84nN8YAu0jovV7LK83_HsmDqOaZ6
+1796360736s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=sorting_provenance%2F.zarray&download=true

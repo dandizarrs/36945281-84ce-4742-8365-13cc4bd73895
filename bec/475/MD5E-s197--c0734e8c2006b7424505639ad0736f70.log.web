@@ -1,0 +1,8 @@
+1796360733s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/sorting/properties/Amplitude/.zarray?versionId=FbN2GPi1bsGxBm3Ik5paNlyDeToNQ7jF
+1796360733s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=sorting%2Fproperties%2FAmplitude%2F.zarray&download=true
+1796360733s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/sorting/properties/ContamPct/.zarray?versionId=LqrZR_g81aGJInQNgYRlwRNgGqVJ_Zso
+1796360733s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=sorting%2Fproperties%2FContamPct%2F.zarray&download=true
+1796360734s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/sorting/properties/decoder_probability/.zarray?versionId=MjkKcneEv4SAiIafVpC92eEhMczGjOrE
+1796360734s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=sorting%2Fproperties%2Fdecoder_probability%2F.zarray&download=true
+1796360735s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/sorting/properties/unitrefine_probability/.zarray?versionId=sp00r1.h8sX79S1CPw_gvZlwepc2e7ky
+1796360735s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=sorting%2Fproperties%2Funitrefine_probability%2F.zarray&download=true

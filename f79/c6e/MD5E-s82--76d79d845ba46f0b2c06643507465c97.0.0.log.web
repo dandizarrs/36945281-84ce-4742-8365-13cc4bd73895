@@ -1,0 +1,12 @@
+1796360697s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/extensions/templates/average/3.0.0?versionId=ro99v7epT463BeaVX988rezq.ZPhlAFZ
+1796360697s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=extensions%2Ftemplates%2Faverage%2F3.0.0&download=true
+1796360698s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/extensions/templates/percentile_1/3.0.0?versionId=.DG6FjXsbicdnytGd2e2NnOF7JzyVQFI
+1796360698s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=extensions%2Ftemplates%2Fpercentile_1%2F3.0.0&download=true
+1796360699s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/extensions/templates/percentile_25/3.0.0?versionId=m_ZXX7xjzqRSsOB81eWDUaU4HkdZkAvf
+1796360699s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=extensions%2Ftemplates%2Fpercentile_25%2F3.0.0&download=true
+1796360700s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/extensions/templates/percentile_75/3.0.0?versionId=ijkbOPCPkMC5W2ea847DHFTiVb7X_ZIF
+1796360700s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=extensions%2Ftemplates%2Fpercentile_75%2F3.0.0&download=true
+1796360704s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/extensions/templates/percentile_99/3.0.0?versionId=UqSUGylGL6Y7E0rS08EyyGlOJVM4rw14
+1796360704s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=extensions%2Ftemplates%2Fpercentile_99%2F3.0.0&download=true
+1796360705s 1 https://dandiarchive.s3.amazonaws.com/zarr/36945281-84ce-4742-8365-13cc4bd73895/extensions/templates/std/3.0.0?versionId=0Y6JLOzPui107wh8mVYq2pPjs6AuQ9P.
+1796360705s 1 https://api.dandiarchive.org/api/zarr/36945281-84ce-4742-8365-13cc4bd73895/files?prefix=extensions%2Ftemplates%2Fstd%2F3.0.0&download=true
